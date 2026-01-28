@@ -1,0 +1,206 @@
+it is a next js project , you will have all the requirements and context listed in requirements.txt file.
+this is a website for a local art shop that sells handmade crafts and paintings. The website should have the following features:
+PROJECT REQUIREMENTS – ART & RANGOLI SHOWCASE WEBSITE
+1. Overall Goal
+
+Build a clean, minimalistic, mobile-first website for showcasing art and handmade products.
+
+Focus on visual presentation, trust, and easy contact.
+
+Selling happens via DM / custom orders, not online checkout.
+
+Prices exist but are hidden by default.
+
+2. Design Philosophy
+
+Mobile-first approach (phones & tablets are primary devices).
+
+Clean, modern, artistic UI.
+
+Simple navigation.
+
+Light, mobile-friendly animations only.
+
+Not restricted to 40+ users, but easy and accessible for all ages.
+
+No clutter, no aggressive UI.
+
+3. Landing Page (Home)
+
+Include the following sections in order:
+
+3.1 Hero / Dashboard Section
+
+A large dashboard-style hero image (use dummy image for now).
+
+Theme inspired by rangoli, handmade art, creativity.
+
+Minimal text overlay (brand feel, not salesy).
+
+3.2 Catalogue Section
+
+Display main categories as cards:
+
+Rangoli
+
+Woolen Mats
+
+Handmade Gifts
+
+Portraits
+
+Each category card includes:
+
+Dummy image
+
+Short description
+
+Clicking a category opens its category page.
+
+3.3 Reviews Preview Section
+
+Section title: “Why Trust Us”
+
+Artistic, warm design (small section).
+
+Short supporting text.
+
+A button: “View Reviews”
+
+Clicking button opens a Reviews Page.
+
+4. Category Pages
+
+For each category (Rangoli, Woolen Mats, Handmade Gifts, Portraits):
+
+Grid/list of items.
+
+Each item shows:
+
+One main image (dummy)
+
+Short description
+
+Clicking an item opens a new item detail page.
+
+5. Item Detail Pages
+
+For every item:
+
+Multiple images (dummy for now).
+
+Long detailed description.
+
+Optional video section (dummy video).
+
+Metadata:
+
+Size
+
+Colors available
+
+Material (if applicable)
+
+Price logic:
+
+Price exists in data.
+
+Price is hidden by default.
+
+Price is shown only if URL contains:
+
+?showPrices=true
+
+
+Otherwise, do not render price UI at all.
+
+Clearly display:
+
+“Custom orders are welcomed” (must be visible).
+
+6. Rangoli Category Special Requirement
+
+In Rangoli category:
+
+Videos must be shown prominently.
+
+Videos appear under the original rangoli items, not mixed randomly.
+
+7. Reviews Page
+
+Separate page.
+
+Grid of review screenshots/images (dummy images).
+
+Simple layout.
+
+Focus on trust and authenticity.
+
+8. Contact & CTA
+
+Floating button at bottom-right on all pages.
+
+Button text: “Contact Us”
+
+On click, redirect directly to:
+
+https://www.instagram.com/_art.maniac._/
+
+
+Animation should be subtle and mobile-friendly.
+
+9. Custom Orders Messaging
+
+Mention “Custom orders are available and welcomed”:
+
+On landing page
+
+On category pages
+
+On item detail pages
+
+This message should feel friendly, not promotional.
+
+10. Media Handling (Important)
+
+Use dummy images and dummy videos everywhere for now.
+
+System should be designed so real media can be swapped later easily.
+
+11. Technical Freedom
+
+AI is allowed to:
+
+Decide internal component structure.
+
+Decide routing and data structure.
+
+Decide animation libraries or techniques.
+
+Constraints:
+
+Mobile-first
+
+Clean
+
+Minimal
+
+No unnecessary dependencies
+
+12. Non-Goals
+
+No cart
+
+No checkout
+
+No payment gateway
+
+No user login
+
+No price visibility by default
+
+13. Summary (Intent)
+
+This website is a visual catalogue + trust builder,
+where discovery happens on the site,
+and conversion happens via Instagram DM and custom orders.
